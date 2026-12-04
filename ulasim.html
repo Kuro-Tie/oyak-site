@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulaşım, Duraklar &amp; Yol Tarifi | Huzur Mahallesi Oyak Sitesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ulaşım, Duraklar &amp; Yol Tarifi</h1>
+      <p>Huzur Mahallesi ve Oyak Sitesi için toplu taşıma hatları, yakın duraklar ve bölgeye erişim rehberi.</p>
+    </header>
+
+    <!-- Sayfalar Arası Hızlı Geçiş -->
+    <div class="categories">
+      <a href="index.html" class="cat-btn" style="text-decoration: none;">&larr; Ana Sayfa</a>
+      <a href="acil-bilgiler.html" class="cat-btn" style="text-decoration: none;">Acil Numaralar</a>
+    </div>
+
+    <!-- Ulaşım Kategori Filtreleri (script.js ile uyumlu) -->
+    <div class="categories">
+      <button type="button" class="cat-btn active" data-filter="all">Tümü</button>
+      <button type="button" class="cat-btn" data-filter="toplu">Toplu Taşıma</button>
+      <button type="button" class="cat-btn" data-filter="durak">Duraklar &amp; Yaya</button>
+      <button type="button" class="cat-btn" data-filter="arac">Yol Tarifi &amp; Araç</button>
+    </div>
+
+    <!-- Ulaşım Kartları -->
+    <div class="grid" id="cardGrid">
+
+      <div class="card" data-cat="toplu">
+        <div>
+          <span class="badge">Toplu Taşıma</span>
+          <h3>Belediye Otobüs Hatları</h3>
+          <p>Huzur Mahallesi güzergahından geçen güncel otobüs hatlarını ve ilk/son sefer saatlerini buraya ekleyebilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:153" class="btn btn-call">153 Hat Bilgisi</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="toplu">
+        <div>
+          <span class="badge">Toplu Taşıma</span>
+          <h3>Minibüs &amp; Dolmuş Güzergahı</h3>
+          <p>Ana arter ve merkez bağlantılı minibüs/dolmuş hatlarının geçiş sıklığı ve son durak notlarını burada tutabilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="index.html" class="btn btn-call">Esnaf Rehberi</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="durak">
+        <div>
+          <span class="badge">Duraklar &amp; Yaya</span>
+          <h3>En Yakın Otobüs &amp; Minibüs Durakları</h3>
+          <p>Oyak Sitesi girişine en yakın durak adlarını ve yaya yürüme sürelerini (örneğin 3-5 dakika) komşular için netleştir.</p>
+        </div>
+        <div class="actions">
+          <a href="#harita-bolumu" class="btn btn-call">Haritada Gör</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="durak">
+        <div>
+          <span class="badge">Duraklar &amp; Yaya</span>
+          <h3>Site Girişi &amp; Yaya Erişimi</h3>
+          <p>Akşam geç saatlerde veya yağışlı havalarda bloklara en güvenli ve aydınlatmalı yaya giriş güzergahını not edebilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="acil-bilgiler.html" class="btn btn-call">Acil Hatlar</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="arac">
+        <div>
+          <span class="badge">Yol Tarifi &amp; Araç</span>
+          <h3>Özel Araçla Yol Tarifi</h3>
+          <p>Çevre ana caddelerinden Huzur Mahallesi ve Oyak Sitesi yönüne sapış noktaları ile dikkat edilmesi gereken kavşakları yazabilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="https://maps.google.com/?q=Huzur+Mahallesi+Oyak+Sitesi" target="_blank" rel="noopener noreferrer" class="btn btn-wp">Google Maps'te Aç</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="arac">
+        <div>
+          <span class="badge">Yol Tarifi &amp; Araç</span>
+          <h3>Misafir &amp; Servis Araçları</h3>
+          <p>Kargo, su/tüp servisi veya misafir araçlarının Oyak Sitesi çevresinde bekleme ve giriş kurallarına dair bilgilendirme notu.</p>
+        </div>
+        <div class="actions">
+          <a href="https://wa.me/905000000000?text=Merhaba,%20Oyak%20Sitesi%20ulaşım%20sayfası%20için%20bilgi%20paylaşmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-wp">Bilgi Gönder</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bölge Haritası Kutusu -->
+    <section id="harita-bolumu" class="map-box" aria-label="Bölge Ulaşım Haritası">
+      <h2>Huzur Mahallesi &amp; Oyak Sitesi Ulaşım Görünümü</h2>
+      <img id="mapImage" src="imgs/harita/huzur-mahallesi.jpg" alt="Huzur Mahallesi ve Oyak Sitesi ulaşım haritası" title="Büyütmek için tıklayın">
+      <p class="map-caption">Bölge ve çevre ulaşım görünümü (Büyütmek için haritanın üzerine tıklayın).</p>
+    </section>
+
+    <!-- Güncelleme / Katkı Kutusu -->
+    <div class="cta-box">
+      <h2>Güncel Hat Saati veya Durak Bilgisi Biliyor musun?</h2>
+      <p>Değişen otobüs hatları, durak yerleri veya yol tarifi notlarını paylaşarak komşuların güncel bilgiye ulaşmasını sağlayabilirsin.</p>
+      <a href="https://wa.me/905000000000?text=Merhaba,%20Oyak%20Sitesi%20ulaşım%20rehberi%20için%20güncel%20bilgi%20iletmek%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn-cta">WhatsApp ile İlet</a>
+    </div>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="site-footer">
+      <p class="disclaimer">
+        <strong>Bilgilendirme:</strong> Bu web sitesi ve rehber, Huzur Mahallesi Oyak Sitesi sakinleri ve çevre işletmeleri için bağımsız olarak hazırlanmış yerel bir bilgilendirme platformudur. OYAK (Ordu Yardımlaşma Kurumu) veya bağlı kuruluşlarıyla herhangi bir resmi bağı, ortaklığı ya da kurumsal temsil yetkisi bulunmamaktadır.
+      </p>
+      <p class="footer-meta">
+        <span>Huzur Mahallesi Oyak Sitesi Rehberi</span>
+        <span>&bull;</span>
+        <span>Ulaşım, Duraklar &amp; Yol Tarifi</span>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Harita Büyütme (Lightbox) Penceresi -->
+  <div id="mapLightbox" class="lightbox" aria-hidden="true">
+    <button type="button" id="closeLightbox" class="lightbox-close" aria-label="Kapat">&times;</button>
+    <img id="lightboxImg" src="" alt="Büyütülmüş harita görünümü">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

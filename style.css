@@ -257,3 +257,34 @@ header p {
 .lightbox-close:hover {
   background: rgba(255, 255, 255, 0.3);
 }
+
+/* Alt Bilgi (Footer) */
+.site-footer {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background: var(--card-bg);
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.site-footer .disclaimer {
+  line-height: 1.65;
+  margin-bottom: 12px;
+}
+
+.site-footer .disclaimer strong {
+  color: var(--text);
+}
+
+.site-footer .footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+}

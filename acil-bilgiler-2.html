@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acil Numaralar &amp; Mahalle Bilgileri | Huzur Mahallesi Oyak Sitesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Acil Numaralar &amp; Mahalle Bilgileri</h1>
+      <p>Huzur Mahallesi ve Oyak Sitesi sakinleri için acil hatlar, altyapı arıza ve belediye rehberi.</p>
+    </header>
+
+    <!-- Ana Sayfaya Dönüş -->
+    <div class="categories">
+      <a href="index.html" class="cat-btn" style="text-decoration: none;">&larr; Ana Sayfa</a>
+    </div>
+
+    <!-- Bilgi Kategori Filtreleri (script.js ile uyumlu) -->
+    <div class="categories">
+      <button type="button" class="cat-btn active" data-filter="all">Tümü</button>
+      <button type="button" class="cat-btn" data-filter="acil">Acil Durum</button>
+      <button type="button" class="cat-btn" data-filter="altyapi">Altyapı &amp; Arıza</button>
+      <button type="button" class="cat-btn" data-filter="belediye">Sağlık &amp; Belediye</button>
+    </div>
+
+    <!-- Bilgi Kartları -->
+    <div class="grid" id="cardGrid">
+
+      <div class="card" data-cat="acil">
+        <div>
+          <span class="badge">Acil Durum</span>
+          <h3>112 Acil Çağrı Merkezi</h3>
+          <p>Ambulans, İtfaiye, Emniyet ve Jandarma tek numarada 7/24 kesintisiz hizmet verir.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:112" class="btn btn-wp">112 Hemen Ara</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="acil">
+        <div>
+          <span class="badge">Acil Durum</span>
+          <h3>Site Güvenlik &amp; Yönetim Notu</h3>
+          <p>Oyak Sitesi giriş kapısı, otopark ve ortak alan duyuruları için site yönetimiyle iletişim bilgilerini buraya ekleyebilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:+905000000000" class="btn btn-call">Yönetimi Ara</a>
+          <a href="https://wa.me/905000000000?text=Merhaba,%20Oyak%20Sitesi%20sakinlerinden%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-wp">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="altyapi">
+        <div>
+          <span class="badge">Altyapı &amp; Arıza</span>
+          <h3>Su &amp; Kanalizasyon Arıza (185)</h3>
+          <p>Planlı su kesintileri, şebeke patlakları ve kanalizasyon tıkanıklıkları için acil çağrı hattı.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:185" class="btn btn-call">185 Ara</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="altyapi">
+        <div>
+          <span class="badge">Altyapı &amp; Arıza</span>
+          <h3>Elektrik Arıza Hattı (186)</h3>
+          <p>Bölgesel elektrik kesintileri, sokak aydınlatma arızaları ve voltaj dalgalanması bildirimleri.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:186" class="btn btn-call">186 Ara</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="altyapi">
+        <div>
+          <span class="badge">Altyapı &amp; Arıza</span>
+          <h3>Doğalgaz Acil Hattı (187)</h3>
+          <p>Gaz kokusu, kaçak şüphesi veya acil vanayı kapatma gereken durumlarda 7/24 aranacak hat.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:187" class="btn btn-wp">187 Acil Ara</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="belediye">
+        <div>
+          <span class="badge">Sağlık &amp; Belediye</span>
+          <h3>Alo 153 &amp; Mahalle Hizmetleri</h3>
+          <p>Çöp toplama, budama/temizlik talepleri, zabıta ve yerel belediye hizmetleri için danışma hattı.</p>
+        </div>
+        <div class="actions">
+          <a href="tel:153" class="btn btn-call">153 Ara</a>
+        </div>
+      </div>
+
+      <div class="card" data-cat="belediye">
+        <div>
+          <span class="badge">Sağlık &amp; Belediye</span>
+          <h3>Aile Sağlığı &amp; Nöbetçi Eczane</h3>
+          <p>Huzur Mahallesi ve çevresindeki güncel nöbetçi eczane bilgilerini buradan kontrol edebilirsin.</p>
+        </div>
+        <div class="actions">
+          <a href="https://www.turkiye.gov.tr/saglik-nobetci-eczane-sorgulama" target="_blank" rel="noopener noreferrer" class="btn btn-call">Eczane Sorgula</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Eksik Bilgi Bildirme Kutusu -->
+    <div class="cta-box">
+      <h2>Mahallede Eksik veya Hatalı Bir Bilgi mi Var?</h2>
+      <p>Güncel site numarası, muhtarlık bilgisi veya komşuların bilmesi gereken önemli bir duyuru varsa iletebilirsin.</p>
+      <a href="https://wa.me/905000000000?text=Merhaba,%20Oyak%20Sitesi%20acil%20bilgiler%20sayfası%20için%20güncelleme%20iletmek%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn-cta">WhatsApp ile Bildir</a>
+    </div>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="site-footer">
+      <p class="disclaimer">
+        <strong>Bilgilendirme:</strong> Bu web sitesi ve rehber, Huzur Mahallesi Oyak Sitesi sakinleri ve çevre işletmeleri için bağımsız olarak hazırlanmış yerel bir bilgilendirme platformudur. OYAK (Ordu Yardımlaşma Kurumu) veya bağlı kuruluşlarıyla herhangi bir resmi bağı, ortaklığı ya da kurumsal temsil yetkisi bulunmamaktadır.
+      </p>
+      <p class="footer-meta">
+        <span>Huzur Mahallesi Oyak Sitesi Rehberi</span>
+        <span>&bull;</span>
+        <span>Acil &amp; Mahalle Bilgileri</span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
