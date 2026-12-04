@@ -288,3 +288,51 @@ header p {
   padding-top: 10px;
   border-top: 1px solid #f1f5f9;
 }
+
+
+/* Sayfalar Arası Gezinme Menüsü */
+.page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid #cbd5e1;
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.nav-link.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+@media (max-width: 520px) {
+  .page-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: center;
+    padding: 10px 12px;
+  }
+}
