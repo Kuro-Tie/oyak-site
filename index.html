@@ -13,11 +13,11 @@
       <p>Site sakinleri için önerilen ustalar, esnaflar ve komşu rehberi.</p>
     </header>
 
-    <!-- Huzur Mahallesi & Oyak Sitesi Harita Alanı -->
+<!-- Huzur Mahallesi & Oyak Sitesi Harita Alanı -->
     <section class="map-box" aria-label="Bölge Haritası">
       <h2>Huzur Mahallesi &amp; Oyak Sitesi Konum Görünümü</h2>
-      <img src="imgs/harita/huzur-mahallesi.png" alt="Huzur Mahallesi ve Oyak Sitesi harita görünümü">
-      <p class="map-caption">Bölge ve çevre ulaşım görünümü — esnaf ve servis hizmetleri bu çevreye yöneliktir.</p>
+      <img id="mapImage" src="imgs/harita/huzur-mahallesi.png" alt="Huzur Mahallesi ve Oyak Sitesi harita görünümü" title="Büyütmek için tıklayın">
+      <p class="map-caption">Bölge ve çevre ulaşım görünümü (Büyütmek için haritanın üzerine tıklayın).</p>
     </section>
 
     <!-- Kategori Butonları -->
@@ -90,5 +90,13 @@
   </div>
 
   <script src="script.js"></script>
+  <!-- Harita Büyütme (Lightbox) Penceresi -->
+  <div id="mapLightbox" class="lightbox" aria-hidden="true">
+    <button type="button" id="closeLightbox" class="lightbox-close" aria-label="Kapat">&times;</button>
+    <img id="lightboxImg" src="" alt="Büyütülmüş harita görünümü">
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </body>
 </html>
