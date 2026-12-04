@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esnaf Başvurusu | Huzur Mahallesi Oyak Sitesi Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Yalnızca bu sayfadaki başvuru formu için ek stiller */
+    .form-box {
+      background: var(--card-bg);
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    .form-box h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    .form-box > p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #ffffff;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 84px;
+    }
+    .btn-submit-wp {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>İşletmenizi Rehbere Ekleyin</h1>
+      <p>Huzur Mahallesi ve Oyak Sitesi sakinlerine doğrudan ulaşmak için mahalle esnafı katılım rehberi.</p>
+    </header>
+
+    <!-- Mobil Uyumlu Sayfa Menüsü -->
+    <nav class="page-nav" aria-label="Sayfa Menüsü">
+      <a href="index.html" class="nav-link">Esnaf Rehberi</a>
+      <a href="acil-bilgiler.html" class="nav-link">Acil Bilgiler</a>
+      <a href="ulasim.html" class="nav-link">Ulaşım &amp; Duraklar</a>
+      <a href="esnaf-ekle.html" class="nav-link active">Esnaf Başvurusu</a>
+    </nav>
+
+    <!-- Katılım Adımları -->
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge">1. Adım</span>
+          <h3>Bilgilerinizi Hazırlayın</h3>
+          <p>İşletme adınızı, hizmet kategorinizi, telefon/WhatsApp numaranızı ve site sakinlerine sunduğunuz kısa hizmeti belirleyin.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">2. Adım</span>
+          <h3>WhatsApp ile İletin</h3>
+          <p>Aşağıdaki formu doldurup tek tuşla hazır başvuru mesajını gönderin. Bilgileriniz mahalle uygunluğu açısından kontrol edilir.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">3. Adım</span>
+          <h3>Rehberde Yayına Alının</h3>
+          <p>Onaylanan işletmeler ilgili kategoride yerini alır; site sakinleri tek dokunuşla arama veya WhatsApp üzerinden size ulaşır.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Otomatik WhatsApp Mesajı Oluşturucu Form -->
+    <section class="form-box" aria-label="Esnaf Başvuru Formu">
+      <h2>Hızlı Başvuru Mesajı Oluştur</h2>
+      <p>Bilgileri doldurduğunuzda mesajınız otomatik hazırlanır ve WhatsApp ekranında açılır.</p>
+
+      <form id="esnafForm">
+        <div class="form-group">
+          <label for="bizName">İşletme / Usta Adı *</label>
+          <input type="text" id="bizName" placeholder="Örn: Huzur Teknik Tesisat" required>
+        </div>
+
+        <div class="form-group">
+          <label for="bizCat">Hizmet Kategorisi *</label>
+          <select id="bizCat" required>
+            <option value="Acil & Tesisat">Acil &amp; Tesisat</option>
+            <option value="Ev & Temizlik">Ev &amp; Temizlik</option>
+            <option value="Emlak & Tadilat">Emlak &amp; Tadilat</option>
+            <option value="Market & Gıda">Market &amp; Gıda</option>
+            <option value="Diğer Hizmetler">Diğer Hizmetler</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="bizPhone">İletişim / WhatsApp Numarası *</label>
+          <input type="tel" id="bizPhone" placeholder="Örn: 05XX XXX XX XX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="bizDesc">Kısa Hizmet Açıklaması *</label>
+          <textarea id="bizDesc" placeholder="Oyak Sitesi ve Huzur Mahallesi sakinlerine sunduğunuz hizmetleri kısaca yazın..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit-wp">WhatsApp Başvuru Mesajını Aç</button>
+      </form>
+    </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="site-footer">
+      <p class="disclaimer">
+        <strong>Bilgilendirme:</strong> Bu web sitesi ve rehber, Huzur Mahallesi Oyak Sitesi sakinleri ve çevre işletmeleri için bağımsız olarak hazırlanmış yerel bir bilgilendirme platformudur. OYAK (Ordu Yardımlaşma Kurumu) veya bağlı kuruluşlarıyla herhangi bir resmi bağı, ortaklığı ya da kurumsal temsil yetkisi bulunmamaktadır.
+      </p>
+      <p class="footer-meta">
+        <span>Huzur Mahallesi Oyak Sitesi Rehberi</span>
+        <span>&bull;</span>
+        <span>Esnaf Katılım &amp; Başvuru</span>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Yalnızca bu sayfaya özel WhatsApp mesaj oluşturma kodu -->
+  <script>
+    document.getElementById("esnafForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      // Kendi WhatsApp numaranı başında 90 olacak şekilde buraya yaz
+      const adminPhone = "905000000000";
+
+      const name = document.getElementById("bizName").value.trim();
+      const cat = document.getElementById("bizCat").value;
+      const phone = document.getElementById("bizPhone").value.trim();
+      const desc = document.getElementById("bizDesc").value.trim();
+
+      const message =
+        "Merhaba, Oyak Sitesi Rehberine işletmemi eklemek istiyorum.\n\n" +
+        "• İşletme Adı: " + name + "\n" +
+        "• Kategori: " + cat + "\n" +
+        "• İletişim: " + phone + "\n" +
+        "• Hizmet Bilgisi: " + desc;
+
+      const wpUrl = "https://wa.me/" + adminPhone + "?text=" + encodeURIComponent(message);
+      window.open(wpUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
